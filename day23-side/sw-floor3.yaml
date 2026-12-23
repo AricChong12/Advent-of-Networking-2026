@@ -1,0 +1,21 @@
+hostname: SW-FLOOR3
+vlans:
+  - id: 10
+    name: STAFF
+  - id: 20
+    name: GUESTS
+  - id: 40
+    name: ARTISTS
+  - id: 99
+    name: MGMT
+ports:
+  - port: FastEthernet0/1
+    name: Suite-301
+    vlan: 20
+  - port: FastEthernet0/2
+    name: Suite-304
+    vlan: 20
+  - port: FastEthernet0/7
+    name: Suite-310
+    vlan: 40
+trunk: GigabitEthernet0/1

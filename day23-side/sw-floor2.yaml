@@ -1,0 +1,21 @@
+hostname: SW-FLOOR2
+vlans:
+  - id: 10
+    name: STAFF
+  - id: 20
+    name: GUESTS
+  - id: 40
+    name: ARTISTS
+  - id: 99
+    name: MGMT
+ports:
+  - port: FastEthernet0/1
+    name: Room-203
+    vlan: 20
+  - port: FastEthernet0/2
+    name: Room-206
+    vlan: 20
+  - port: FastEthernet0/3
+    name: Room-208
+    vlan: 40
+trunk: GigabitEthernet0/1
